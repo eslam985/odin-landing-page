@@ -1,0 +1,212 @@
+/* reset css */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+/* global style */
+body {
+    font-family: "Roboto", sans-serif;
+    margin: 0;
+    padding: 0;
+    background-color: #f5f5f5;
+}
+
+.container {
+    max-width: 80%;
+    margin: auto;
+    padding: 20px 0;
+}
+
+/* start header */
+header {
+    background-color: #1F2937;
+}
+
+.parent-header {
+    display: flex;
+    flex-direction: column;
+    gap: 50px;
+    padding: 20px 20px 40px;
+
+}
+
+/* start header-logo */
+.header-logo-links {
+    display: flex;
+    justify-content: space-between;
+}
+
+.header-logo-links span {
+    font-size: 24px;
+    font-weight: bold;
+    color: #f9faf8
+}
+
+.header-logo-links ul {
+    display: flex;
+    gap: 30px;
+}
+
+.header-logo-links ul li {
+    list-style: none;
+}
+
+.header-logo-links ul li a {
+    font-size: 18px;
+    color: #e5e7eb;
+    text-decoration: none;
+}
+
+/* end header-logo */
+
+
+/* start header-info */
+.header-info {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+}
+
+.header-info .left-info h1 {
+    font-size: 48px;
+    font-weight: 900;
+    color: #f9faf8;
+}
+
+.header-info .left-info p {
+    color: #E5E7EB;
+    padding: 10px;
+    font-size: 17px;
+}
+
+.header-info .left-info button {
+    background-color: #3B82F6;
+    color: #FFFFFF;
+    font-size: 18px;
+    padding: 10px 40px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+}
+
+/* end header-info */
+
+/* end header */
+
+/* start Some random information */
+
+h2 {
+    text-align: center;
+    padding: 30px;
+    color: #1F2937;
+    font-size: 36px;
+    font-weight: 900;
+}
+
+.parent-info {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 40px;
+}
+
+
+.parent-info .info {
+    flex: 1;
+    flex-basis: 0;
+    padding-bottom: 50px;
+}
+
+.parent-info .info img {
+    max-width: 100%;
+    height: auto;
+    border-radius: 10px;
+    border: 4px solid #3882F6;
+    /* إضافة الحد الأزرق */
+}
+
+.parent-info .info p {
+    text-align: center;
+    color: #515B68;
+}
+
+/* end Some random information */
+
+/* start quote section  */
+
+.quote {
+    padding: 60px;
+    background-color: #E5E7EB;
+}
+
+.quote p {
+    font-size: 36px;
+    font-style: italic;
+    color: #3A4350;
+    width: 75%;
+    margin: auto;
+}
+
+.quote span {
+    display: block;
+    font-weight: 900;
+    font-size: 22px;
+    width: 75%;
+    margin: 10px auto 0;
+    text-align: right;
+}
+
+
+/* end quote section  */
+
+/* start Call to Action */
+/* .grand {
+    height: 40vh;
+} */
+.parent-call {
+    display: flex;
+    justify-content: space-around;
+    align-items: center;
+    background-color: #3B82F6;
+    color: #E5E7EB;
+    padding: 30px 0;
+    margin: 30px 0;
+    border-radius: 8px;
+}
+
+.parent-call .call h3 {
+    color: #FFFFFF;
+}
+
+.parent-call .call p {
+    color: #D6DEEC;
+    font-size: 14px;
+}
+
+.parent-call button {
+    background-color: #3B82F6;
+    color: #fff;
+    border: 1.5px solid #fff;
+    border-radius: 5px;
+    cursor: pointer;
+    width: 80px;
+    height: 25px;
+}
+
+/* end Call to Action */
+
+/* start footer */
+
+.footer {
+    padding: 30px 0;
+    background-color: #1F2937;
+    color: #fff;
+    text-align: center;
+}
+
+.footer p {
+    color: #A5A9AE;
+}
+
+/* end footer */
